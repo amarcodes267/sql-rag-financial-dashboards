@@ -1,0 +1,8 @@
+__pycache__/
+.env
+.venv/
+venv/
+data/chroma/*
+!data/chroma/.gitkeep
+*.pyc
+__pycache__/

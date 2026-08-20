@@ -1,0 +1,8 @@
+streamlit
+langchain
+google-generativeai
+chromadb
+pypdf
+sqlalchemy
+pandas
+python-dotenv

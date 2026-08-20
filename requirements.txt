@@ -1,8 +1,6 @@
 streamlit
-langchain
-google-generativeai
-chromadb
-pypdf
-sqlalchemy
 pandas
+pypdf
 python-dotenv
+google-genai
+matplotlib

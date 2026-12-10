@@ -4,5 +4,6 @@ pandas
 pypdf
 python-dotenv
 google-genai
+chromadb
 SQLAlchemy
 matplotlib
